@@ -1,0 +1,25 @@
+.banner{
+  margin: auto;
+  padding: 75px;
+  border-radius: 10px;
+  background: linear-gradient(#a71bcd 0%, #5992d7 100%); 
+  color: black;
+
+  .btn-primary{
+    background-color: white;
+    border-radius: 5px;
+    color: black;
+    padding: 10px;
+  }
+  .titulo{
+    font-size: 40px;
+    padding: 10px;
+  }
+  p{
+    font-size: 18px;
+    line-height: 1.5;
+    padding: 10px;
+    font-family: sans;
+  }
+  
+}
